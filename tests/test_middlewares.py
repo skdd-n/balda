@@ -6,7 +6,7 @@ from types import SimpleNamespace
 import pytest
 from aiogram.types import CallbackQuery, Chat, Message, User
 
-from balda.middlewares import DENIED_TEXT, PRIVATE_ONLY_TEXT, AccessMiddleware
+from src.middlewares import DENIED_TEXT, PRIVATE_ONLY_TEXT, AccessMiddleware
 
 ALLOWED = frozenset({1001, 2002})
 

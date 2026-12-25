@@ -2,7 +2,7 @@ from __future__ import annotations
 
 import pytest
 
-from balda.money import EntryParseError, format_money, parse_entry
+from src.money import EntryParseError, format_money, parse_entry
 
 NBSP = "\u00a0"
 

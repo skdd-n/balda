@@ -6,11 +6,11 @@ import pytest
 from aiogram.methods import AnswerCallbackQuery
 from aiogram.test import Blueprint, BotTestEnvironment, UserActor, default_blueprint
 
-from balda.app import create_dispatcher
-from balda.config import Settings
-from balda.db import WalletDB
-from balda.handlers import WalletForm
-from balda.keyboards import (
+from src.app import create_dispatcher
+from src.config import Settings
+from src.db import WalletDB
+from src.handlers import WalletForm
+from src.keyboards import (
     CB_ADD_DEPOSIT,
     CB_ADD_EXPENSE,
     CB_BALANCE,
@@ -18,9 +18,9 @@ from balda.keyboards import (
     CB_MAIN,
     history_callback,
 )
-from balda.middlewares import DENIED_TEXT
-from balda.models import KIND_EXPENSE
-from balda.texts import format_date
+from src.middlewares import DENIED_TEXT
+from src.models import KIND_EXPENSE
+from src.texts import format_date
 
 # --------------------------------------------------------------------- fixtures
 

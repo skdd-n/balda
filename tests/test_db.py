@@ -5,8 +5,8 @@ from datetime import date
 
 import pytest
 
-from balda.db import WalletDB
-from balda.models import (
+from src.db import WalletDB
+from src.models import (
     DAILY_TITLE,
     HISTORY_KINDS,
     KIND_DAILY,

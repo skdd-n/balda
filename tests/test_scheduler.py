@@ -6,10 +6,10 @@ from zoneinfo import ZoneInfo
 
 import pytest
 
-from balda.config import Settings
-from balda.db import WalletDB
-from balda.keyboards import back_to_menu_keyboard
-from balda.scheduler import (
+from src.config import Settings
+from src.db import WalletDB
+from src.keyboards import back_to_menu_keyboard
+from src.scheduler import (
     daily_accrual_loop,
     run_accrual_cycle,
     seconds_until_next_midnight,

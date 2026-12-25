@@ -2,7 +2,7 @@ from __future__ import annotations
 
 import pytest
 
-from balda.handlers import _parse_history_callback
+from src.handlers import _parse_history_callback
 
 
 @pytest.mark.parametrize(

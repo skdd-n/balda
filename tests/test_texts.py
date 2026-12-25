@@ -5,7 +5,7 @@ from datetime import date
 
 import pytest
 
-from balda.models import (
+from src.models import (
     DAILY_TITLE,
     KIND_DAILY,
     KIND_DEPOSIT,
@@ -15,7 +15,7 @@ from balda.models import (
     Summary,
     Transaction,
 )
-from balda.texts import (
+from src.texts import (
     accruals_word,
     days_word,
     deposit_saved_notice,

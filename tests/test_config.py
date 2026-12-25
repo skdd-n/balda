@@ -4,7 +4,7 @@ from pathlib import Path
 
 import pytest
 
-from balda.config import BASE_DIR, ConfigError, Settings
+from src.config import BASE_DIR, ConfigError, Settings
 
 ENV_KEYS = (
     "BOT_TOKEN",

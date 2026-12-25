@@ -5,8 +5,8 @@ from datetime import date
 
 import pytest
 
-from balda.config import Settings
-from balda.db import WalletDB
+from src.config import Settings
+from src.db import WalletDB
 
 START_DATE = date(2026, 12, 20)
 
