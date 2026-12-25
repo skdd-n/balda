@@ -1,0 +1,12 @@
+name: balda
+
+services:
+    bot:
+        image: docker.io/fairygel/balda:${BALDA_TAG:?BALDA_TAG is required}
+        env_file:
+            - .env
+        volumes:
+            - ./data:/app/data:Z
+        restart: unless-stopped
+        stop_signal: SIGINT
+        stop_grace_period: 15s
